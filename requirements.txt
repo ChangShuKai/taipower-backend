@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+apscheduler
+beautifulsoup4
+requests
+pyproj
